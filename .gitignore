@@ -1,0 +1,8 @@
+#build files
+build/
+
+#VSCode settings
+.vscode/
+
+#MacOS system files
+.DS_Store
