@@ -6,3 +6,8 @@ build/
 
 #MacOS system files
 .DS_Store
+
+#other
+.cache/
+.env
+node_modules/
